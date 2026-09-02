@@ -2,7 +2,7 @@ import streamlit as st
 
 st.set_page_config(page_title="VAT 7% Calculator", layout="centered")
 
-st.title("คำนวณราคาภาษี VAT 7%")
+st.title("คำนวณภาษี VAT 7%")
 
 # ช่องกรอกข้อมูล
 price = st.number_input("ราคาสินค้าก่อนคิดราคาภาษี (บาท)", min_value=0.0, step=100.0, format="%.2f")
